@@ -1,0 +1,490 @@
+{
+ "key": "e8dee7c7",
+ "stars": 2490,
+ "contributions": 618,
+ "repos": 23,
+ "followers": 296,
+ "languages": [
+  [
+   "Kotlin",
+   1816901
+  ],
+  [
+   "C++",
+   202913
+  ],
+  [
+   "Python",
+   46759
+  ],
+  [
+   "CMake",
+   4820
+  ],
+  [
+   "Java",
+   998
+  ],
+  [
+   "C",
+   506
+  ],
+  [
+   "HTML",
+   381
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 6,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 5,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 22,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 4,
+  "longest": 19
+ },
+ "pins": [
+  {
+   "name": "Tomato",
+   "url": "https://github.com/nsh07/Tomato",
+   "text": "Minimalist, data-oriented pomodoro timer for Android and Desktop based on Material 3 Expressive",
+   "fork": false,
+   "stars": 1595,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "material-3-expressive",
+    "material3",
+    "material3-expressive",
+    "pomodoro",
+    "pomodoro-clock",
+    "pomodoro-timer",
+    "hacktoberfest",
+    "compose-multiplatform"
+   ]
+  },
+  {
+   "name": "WikiReader",
+   "url": "https://github.com/nsh07/WikiReader",
+   "text": "Android app for reading Wikipedia pages distraction-free",
+   "fork": false,
+   "stars": 835,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "wikipedia",
+    "wikipedia-api",
+    "material-3",
+    "material-3-expressive",
+    "material3",
+    "material3-expressive",
+    "hacktoberfest"
+   ]
+  },
+  {
+   "name": "SimplyGraph",
+   "url": "https://github.com/nsh07/SimplyGraph",
+   "text": "A graphing calculator for Android",
+   "fork": false,
+   "stars": 35,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-ndk",
+    "graphing-calculator",
+    "kotlin",
+    "exprtk",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "name": "urbanite",
+   "url": "https://github.com/nsh07/urbanite",
+   "text": "Command-line client for Urban Dictionary",
+   "fork": false,
+   "stars": 4,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Pie-Chart-Creator",
+   "url": "https://github.com/nsh07/Pie-Chart-Creator",
+   "text": "A Python program which creates a pie chart using MatPlotLib and has a GUI created using Tkinter.",
+   "fork": false,
+   "stars": 5,
+   "language": "Python",
+   "topics": [
+    "python",
+    "tkinter",
+    "matplotlib",
+    "pie-chart"
+   ]
+  },
+  {
+   "name": "nsh07.github.io",
+   "url": "https://github.com/nsh07/nsh07.github.io",
+   "text": "My portfolio website",
+   "fork": false,
+   "stars": 5,
+   "language": "Kotlin",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Tomato",
+   "url": "https://github.com/nsh07/Tomato",
+   "text": "Minimalist, data-oriented pomodoro timer for Android and Desktop based on Material 3 Expressive",
+   "fork": false,
+   "stars": 1595,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "material-3-expressive",
+    "material3",
+    "material3-expressive",
+    "pomodoro",
+    "pomodoro-clock",
+    "pomodoro-timer",
+    "hacktoberfest",
+    "compose-multiplatform"
+   ]
+  },
+  {
+   "name": "WikiReader",
+   "url": "https://github.com/nsh07/WikiReader",
+   "text": "Android app for reading Wikipedia pages distraction-free",
+   "fork": false,
+   "stars": 835,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "wikipedia",
+    "wikipedia-api",
+    "material-3",
+    "material-3-expressive",
+    "material3",
+    "material3-expressive",
+    "hacktoberfest"
+   ]
+  },
+  {
+   "name": "SimplyGraph",
+   "url": "https://github.com/nsh07/SimplyGraph",
+   "text": "A graphing calculator for Android",
+   "fork": false,
+   "stars": 35,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-ndk",
+    "graphing-calculator",
+    "kotlin",
+    "exprtk",
+    "jetpack-compose"
+   ]
+  },
+  {
+   "name": "nsh07.github.io",
+   "url": "https://github.com/nsh07/nsh07.github.io",
+   "text": "My portfolio website",
+   "fork": false,
+   "stars": 5,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "nsh07",
+   "url": "https://github.com/nsh07/nsh07",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 5,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Pie-Chart-Creator",
+   "url": "https://github.com/nsh07/Pie-Chart-Creator",
+   "text": "A Python program which creates a pie chart using MatPlotLib and has a GUI created using Tkinter.",
+   "fork": false,
+   "stars": 5,
+   "language": "Python",
+   "topics": [
+    "python",
+    "tkinter",
+    "matplotlib",
+    "pie-chart"
+   ]
+  },
+  {
+   "name": "urbanite",
+   "url": "https://github.com/nsh07/urbanite",
+   "text": "Command-line client for Urban Dictionary",
+   "fork": false,
+   "stars": 4,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "pomodoro",
+   "url": "https://github.com/nsh07/pomodoro",
+   "text": "Basic Qt pomodoro app",
+   "fork": false,
+   "stars": 2,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "urban-plus-plus",
+   "url": "https://github.com/nsh07/urban-plus-plus",
+   "text": "Easy to use C++ wrapper for the Urban Dictionary API",
+   "fork": false,
+   "stars": 2,
+   "language": "C++",
+   "topics": [
+    "cpp",
+    "cplusplus",
+    "libcurl",
+    "nlohmann-json",
+    "urban-dictionary"
+   ]
+  },
+  {
+   "name": "cpp-gui-template-sdl2",
+   "url": "https://github.com/nsh07/cpp-gui-template-sdl2",
+   "text": "C++ GUI starter project template with CMake and Cpack, Dear ImGui, and SDL2.",
+   "fork": true,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "btop",
+   "url": "https://github.com/nsh07/btop",
+   "text": "A monitor of resources",
+   "fork": true,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "lawnicons",
+   "url": "https://github.com/nsh07/lawnicons",
+   "text": "",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Calculator",
+   "url": "https://github.com/nsh07/Calculator",
+   "text": "A calculator with a Tkinter GUI made in Python",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "python",
+    "calculator",
+    "tkinter",
+    "tkinter-gui",
+    "math"
+   ]
+  },
+  {
+   "name": "Dice-Roller",
+   "url": "https://github.com/nsh07/Dice-Roller",
+   "text": "A super simple Python program which can give you random number from a dice (i.e., a number from 1 through 6) and can toss a coin (not animated)",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "python",
+    "random",
+    "random-number-generator",
+    "coin-toss",
+    "coin-flip",
+    "dice-roller"
+   ]
+  },
+  {
+   "name": "PlaceMe",
+   "url": "https://github.com/nsh07/PlaceMe",
+   "text": "Campus-to-corporate placement platform: a React frontend for students to browse/apply to jobs and recruiters to post roles and review applicants.",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "ChromaDecks",
+   "url": "https://github.com/nsh07/ChromaDecks",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "ProfilePage",
+   "url": "https://github.com/nsh07/ProfilePage",
+   "text": "Simple profile page UI",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "codeforces-solutions",
+   "url": "https://github.com/nsh07/codeforces-solutions",
+   "text": "My solution code for various codeforces problems",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "code-backup",
+   "url": "https://github.com/nsh07/code-backup",
+   "text": "Backup of local code",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "password-generator",
+   "url": "https://github.com/nsh07/password-generator",
+   "text": "Simple, minimalistic, lightweight password generator app for desktop",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "termux-packages",
+   "url": "https://github.com/nsh07/termux-packages",
+   "text": "A build system and primary set of packages for Termux.",
+   "fork": true,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Melodine",
+   "url": "https://github.com/nsh07/Melodine",
+   "text": "play music lol",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "test",
+   "url": "https://github.com/nsh07/test",
+   "text": "A repository for me to practice using Git",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
