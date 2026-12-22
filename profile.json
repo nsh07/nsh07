@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "login": "nsh07",
+  "seed": "#27F0F4",
+  "seedFromAvatar": true,
+  "scheme": "monochrome",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "about",
+    "stack",
+    "stats",
+    "streak",
+    "socials",
+    "buttons",
+    "projects",
+    "wave"
+  ],
+  "hidden": [
+    "projects",
+    "wave",
+    "buttons",
+    "about",
+    "streak"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Nishant",
+    "subtitle": "I make software that makes a difference",
+    "typing": false,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Kolkata"
+      },
+      {
+        "icon": "school",
+        "label": "IIIT Bhagalpur"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "favorite",
+        "label": ""
+      },
+      {
+        "icon": "favorite",
+        "label": ""
+      },
+      {
+        "icon": "favorite",
+        "label": ""
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:swift",
+            "label": "Swift"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:c",
+            "label": "C"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:gnubash",
+            "label": "Bash/ZSH"
+          }
+        ]
+      },
+      {
+        "title": "Technologies",
+        "items": [
+          {
+            "icon": "brand:android",
+            "label": "Android"
+          },
+          {
+            "icon": "brand:apple",
+            "label": "iOS"
+          },
+          {
+            "icon": "brand:gradle",
+            "label": "Gradle"
+          },
+          {
+            "icon": "brand:jetpackcompose",
+            "label": "Jetpack Compose"
+          },
+          {
+            "icon": "brand:swift",
+            "label": "SwiftUI"
+          },
+          {
+            "icon": "brand:fedora",
+            "label": "Linux"
+          }
+        ]
+      },
+      {
+        "title": "Other",
+        "items": [
+          {
+            "icon": "brand:googlesheets",
+            "label": "Excel"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:gimp",
+            "label": "GIMP"
+          },
+          {
+            "icon": "brand:inkscape",
+            "label": "Inkscape"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": false
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/nsh_zero7"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.gg/MHhBQcxHu6"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/nsh_zero7"
+      },
+      {
+        "icon": "language",
+        "url": "https://nsh07.github.io"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": false
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://example.com",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
