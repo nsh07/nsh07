@@ -1,9 +1,9 @@
 {
- "key": "df9ee25",
- "stars": 2494,
+ "key": "a03c5385",
+ "stars": 2495,
  "contributions": 619,
  "repos": 23,
- "followers": 296,
+ "followers": 295,
  "languages": [
   [
    "Kotlin",
@@ -169,7 +169,7 @@
    "url": "https://github.com/nsh07/WikiReader",
    "text": "Android app for reading Wikipedia pages distraction-free",
    "fork": false,
-   "stars": 835,
+   "stars": 836,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -259,7 +259,7 @@
    "url": "https://github.com/nsh07/WikiReader",
    "text": "Android app for reading Wikipedia pages distraction-free",
    "fork": false,
-   "stars": 835,
+   "stars": 836,
    "language": "Kotlin",
    "topics": [
     "android",
